@@ -1,0 +1,5 @@
+{
+  "name": "ContourMap.app Refactored",
+  "description": "A modern React refactor of the Contour Map generator application using TypeScript and Tailwind CSS.",
+  "requestFramePermissions": []
+}
